@@ -1,0 +1,51 @@
+﻿@model NovaOnline_Admin_Web.Models.Productos.ProductoViewModel
+
+@{
+    ViewData["Title"] = "Modificar Producto";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/productos_form.css" />
+}
+
+<div class="nuevo-container">
+
+    <h2 class="nuevo-title">Modificar Producto</h2>
+
+    @if (ViewBag.Errores != null)
+    {
+        <div class="alert alert-danger">
+            <ul>
+                @foreach (var err in (List<string>)ViewBag.Errores)
+                {
+                    <li>@err</li>
+                }
+            </ul>
+        </div>
+    }
+
+
+    <form method="post" action="@Url.Action("Modificar")">
+
+        <div class="form-group-modern">
+            <label class="label-modern">Número de Producto</label>
+            <input asp-for="Codigo" class="input-modern" readonly />
+        </div>
+
+        <div class="form-group-modern">
+            <label class="label-modern">Nombre</label>
+            <input asp-for="Nombre" class="input-modern" maxlength="90" required />
+        </div>
+
+        <div class="form-group-modern">
+            <label class="label-modern">Precio</label>
+            <input asp-for="Precio" type="number" step="0.01" class="input-modern" required />
+        </div>
+
+        <div class="acciones">
+            <button class="btn-save" type="submit">Guardar Cambios</button>
+            <a href="@Url.Action("Index")" class="btn-cancel">Cancelar</a>
+        </div>
+
+    </form>
+</div>

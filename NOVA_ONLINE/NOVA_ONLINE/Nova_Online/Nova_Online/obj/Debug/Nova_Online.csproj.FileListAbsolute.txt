@@ -1,0 +1,158 @@
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Nova_Online.exe.config
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Nova_Online.exe
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Nova_Online.pdb
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.csproj.AssemblyReference.cache
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Mantenimiento_Proveedores.resources
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Entrada_Productos.resources
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Compras.resources
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Mantenimiento_Clientes.resources
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Principal.resources
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Properties.Resources.resources
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.csproj.GenerateResource.cache
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.csproj.CoreCompileInputs.cache
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.exe
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.pdb
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Almacen.Compras.resources
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Almacen.Registro_Bitacoracs.resources
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Buffers.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.IO.Pipelines.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Memory.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Json.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.ValueTuple.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Buffers.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.IO.Pipelines.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Memory.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Json.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.ValueTuple.xml
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Almacen.Salida_Producto.resources
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Onl.06726E71.Up2Date
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Newtonsoft.Json.dll
+C:\Users\karol\Downloads\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Newtonsoft.Json.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Nova_Online.exe.config
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Nova_Online.exe
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Nova_Online.pdb
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Newtonsoft.Json.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Buffers.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.IO.Pipelines.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Memory.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Json.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.ValueTuple.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Newtonsoft.Json.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Buffers.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.IO.Pipelines.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Memory.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Json.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.ValueTuple.xml
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.csproj.AssemblyReference.cache
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Almacen.Compras.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Mantenimiento_Proveedores.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Entrada_Productos.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Almacen.Registro_Bitacoracs.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Almacen.Salida_Producto.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Usuarios.FrmLogin.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Usuarios.FrmRegistro_Usuario.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Usuarios.FrmUsuariosEdicion.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Compras.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Mantenimiento_Clientes.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Principal.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Properties.Resources.resources
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.csproj.GenerateResource.cache
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.csproj.CoreCompileInputs.cache
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Onl.06726E71.Up2Date
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.exe
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.pdb
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Nova_Online.exe.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Nova_Online.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Nova_Online.pdb
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\csc.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\csc.exe.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\csc.rsp
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\csi.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\csi.exe.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\csi.rsp
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.Managed.Core.targets
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\System.Buffers.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\System.Collections.Immutable.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\System.Memory.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\System.Numerics.Vectors.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\System.Reflection.Metadata.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\vbc.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\vbc.exe.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\vbc.rsp
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\VBCSCompiler.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\roslyn\VBCSCompiler.exe.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Newtonsoft.Json.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Buffers.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.IO.Pipelines.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Memory.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Json.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.ValueTuple.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\Newtonsoft.Json.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Buffers.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.IO.Pipelines.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Memory.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Text.Json.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\bin\Debug\System.ValueTuple.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.csproj.AssemblyReference.cache
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Almacen.Compras.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Mantenimiento_Proveedores.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Entrada_Productos.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Almacen.Registro_Bitacoracs.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Almacen.Salida_Producto.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Usuarios.FrmLogin.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Usuarios.FrmRegistro_Usuario.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Usuarios.FrmUsuariosEdicion.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Compras.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Mantenimiento_Clientes.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Principal.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.Properties.Resources.resources
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.csproj.GenerateResource.cache
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.csproj.CoreCompileInputs.cache
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Onl.06726E71.Up2Date
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\Nova_Online\obj\Debug\Nova_Online.pdb

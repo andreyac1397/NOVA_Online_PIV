@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "WS_AUTENTICACION\\WS_AUTENTICACION\\WS_AUTENTICACION.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "NovaOnline_Admin_Web\\NovaOnline_Admin_Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

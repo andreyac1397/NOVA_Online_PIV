@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\NovaOnline_Admin_Web.props" />
+</Project>

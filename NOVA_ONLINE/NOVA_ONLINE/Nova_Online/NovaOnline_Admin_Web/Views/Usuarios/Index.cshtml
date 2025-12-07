@@ -1,0 +1,137 @@
+﻿@model List<WebNovaOnline.Models.Usuarios.UsuarioModel>
+
+@{
+    ViewData["Title"] = "Usuarios";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/usuarios.css" />
+}
+
+@section Scripts {
+    <script src="~/js/usuarios.js"></script>
+}
+
+<div class="usuarios-container">
+
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-info mb-3">
+            @TempData["Mensaje"]
+        </div>
+    }
+
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="usuarios-title">Gestión de Usuarios</h2>
+
+        <a asp-action="Nuevo" class="btn btn-modern btn-new">
+            + Nuevo usuario
+        </a>
+    </div>
+
+    <!-- =======================
+         FILTROS
+    ======================== -->
+    <form id="formFiltrosUsuarios" method="get" asp-action="Index" class="usuarios-filtros">
+
+        <!-- Buscador -->
+        <input id="filtroUsuarios"
+               type="text"
+               name="filtro"
+               placeholder="Buscar por identificación, nombre o correo..."
+               value="@(ViewBag.Filtro ?? "")" />
+
+        <!-- Filtro por tipo -->
+        <select id="tipoUsuarios" name="tipo" class="usuarios-select">
+            <option value="0" selected="@(ViewBag.Tipo == 0)">Todos</option>
+            <option value="1" selected="@(ViewBag.Tipo == 1)">Administrador</option>
+            <option value="2" selected="@(ViewBag.Tipo == 2)">Cliente</option>
+        </select>
+
+
+        <button type="submit" class="btn btn-modern">Buscar</button>
+
+        <a asp-action="Index" class="btn btn-secondary">Limpiar</a>
+
+    </form>
+
+    <!-- =======================
+         TABLA
+    ======================== -->
+    <div class="table-scroll">
+        <table class="table-modern">
+            <thead>
+                <tr>
+                    <th>Identificación</th>
+                    <th>Nombre Completo</th>
+                    <th>Correo</th>
+                    <th>Tipo</th>
+                    <th class="col-estado">Estado</th>
+                    <th class="col-acciones">Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var u in Model)
+                    {
+                        <tr>
+                            <td>@u.Identificacion</td>
+                            <td>@u.NombreCompleto</td>
+                            <td>@u.Correo</td>
+                            <td>@u.TipoDescripcion</td>
+                            <td>@u.Estado</td>
+
+                            <td>
+                                <!-- BOTÓN MODIFICAR (igual que proveedores) -->
+                                <a asp-action="Editar"
+                                   asp-route-identificacion="@u.Identificacion"
+                                   class="btn btn-accion btn-warning-modern">
+                                    Modificar
+                                </a>
+
+                                <!-- ACTIVAR / INACTIVAR -->
+                                <form asp-action="CambiarEstado"
+                                      method="post"
+                                      style="display:inline-block;">
+
+                                    <input type="hidden" name="identificacion" value="@u.Identificacion" />
+
+                                    @if (u.Estado == "Activo")
+                                    {
+                                        <button type="submit"
+                                                name="nuevoEstado"
+                                                value="Inactivo"
+                                                class="btn btn-accion btn-inactivar">
+                                            Inactivar
+                                        </button>
+                                    }
+                                    else
+                                    {
+                                        <button type="submit"
+                                                name="nuevoEstado"
+                                                value="Activo"
+                                                class="btn btn-accion btn-activar">
+                                            Activar
+                                        </button>
+                                    }
+                                </form>
+                            </td>
+
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="6" class="text-center">
+                            No hay usuarios registrados.
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+</div>

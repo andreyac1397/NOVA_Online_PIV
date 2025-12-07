@@ -1,0 +1,80 @@
+{
+  "FechaBitacora": "2025-11-25 15:27:48",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "NgJ+SlX696vjMecWSx2LYg==",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-25 15:39:27",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "NgJ+SlX696vjMecWSx2LYg==",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-25 15:54:59",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "SnZRl2BUMHBjgmcorBXa8jDNgk7n/iiTLcwkJTP6ZUI=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-25 15:55:35",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "SnZRl2BUMHBjgmcorBXa8jDNgk7n/iiTLcwkJTP6ZUI=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-25 15:57:17",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "SnZRl2BUMHBjgmcorBXa8jDNgk7n/iiTLcwkJTP6ZUI=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-25 15:59:21",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-25 15:59:22",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-25 16:07:42",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "SnZRl2BUMHBjgmcorBXa8jDNgk7n/iiTLcwkJTP6ZUI=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-25 16:10:15",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "SnZRl2BUMHBjgmcorBXa8jDNgk7n/iiTLcwkJTP6ZUI=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-25 16:10:38",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "SnZRl2BUMHBjgmcorBXa8jDNgk7n/iiTLcwkJTP6ZUI=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---

@@ -1,0 +1,162 @@
+﻿/* ================================
+   DISEÑO MODERNO PARA PRODUCTOS
+   ================================ */
+
+/* Contenedor general */
+.productos-container {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Título principal */
+.productos-title {
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 25px;
+}
+
+/* Filtros */
+.productos-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+    .productos-filtros input[type="text"] {
+        flex: 1;
+        min-width: 240px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+        padding: 10px 14px;
+        font-size: 15px;
+    }
+
+/* Dropdown */
+.select-orden {
+    min-width: 200px;
+    border-radius: 6px;
+    padding: 9px 12px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* Botones */
+.btn-modern {
+    background: #3498db;
+    color: white !important;
+    padding: 9px 16px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: none;
+    transition: 0.2s;
+}
+
+    .btn-modern:hover {
+        background: #217dbb;
+    }
+
+.btn-new {
+    background: #2ecc71;
+}
+
+    .btn-new:hover {
+        background: #27ae60;
+    }
+
+/* ================================
+   TABLA CON SCROLL
+   ================================ */
+
+/* Contenedor del scroll */
+.table-scroll {
+    max-height: 480px; /* AJUSTA AQUÍ EL ALTO DEL ÁREA */
+    overflow-y: auto;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #e0e0e0;
+}
+
+/* Tabla moderna */
+.table-modern {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+    /* Encabezado sticky */
+    .table-modern thead tr {
+        background: #2c3e50;
+        color: white;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+
+    /* Filas */
+    .table-modern tbody tr:hover {
+        background: #f5faff;
+    }
+
+    /* Columnas con separación */
+    .table-modern td,
+    .table-modern th {
+        padding: 12px 16px;
+        border-bottom: 1px solid #eee;
+        white-space: nowrap;
+    }
+
+/* Columnas específicas */
+.col-codigo {
+    width: 140px;
+}
+
+.col-nombre {
+    width: 280px;
+}
+
+.col-existencia {
+    width: 100px;
+    text-align: center;
+}
+
+.col-precio {
+    width: 140px;
+}
+
+.col-acciones {
+    width: 140px;
+    text-align: center;
+}
+
+/* Botón acción */
+.btn-accion {
+    padding: 4px 10px;
+    font-size: 13px;
+    border-radius: 5px;
+}
+
+.btn-warning-modern {
+    background: #f1c40f;
+    color: #2c3e50;
+}
+
+    .btn-warning-modern:hover {
+        background: #d4ac0d;
+    }
+
+/* Responsive */
+@media(max-width: 768px) {
+    .productos-filtros {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .select-orden {
+        width: 100%;
+    }
+}

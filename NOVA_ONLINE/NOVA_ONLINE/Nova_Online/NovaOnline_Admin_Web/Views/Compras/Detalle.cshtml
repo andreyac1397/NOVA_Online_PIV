@@ -1,0 +1,86 @@
+﻿@model NovaOnline_Admin_Web.Models.Compras.CompraDetalleViewModel
+
+@{
+    ViewData["Title"] = "Detalle de Compra";
+}
+
+<link rel="stylesheet" href="~/css/productos.css" />
+
+<div class="productos-container">
+
+    <!-- TÍTULO -->
+    <h2 class="productos-title">Detalle de la Compra</h2>
+
+    <!-- ENCABEZADO -->
+    <div class="detalle-encabezado">
+
+        <div class="detalle-item">
+            <label>Número de Ingreso:</label>
+            <span>@Model.NumeroIngreso</span>
+        </div>
+
+        <div class="detalle-item">
+            <label>Fecha:</label>
+            <span>@Model.FechaCompra</span>
+        </div>
+
+        <div class="detalle-item">
+            <label>Cédula Jurídica:</label>
+            <span>@Model.CedulaJuridica</span>
+        </div>
+
+        <div class="detalle-item">
+            <label>Empresa:</label>
+            <span>@Model.NombreEmpresa</span>
+        </div>
+
+    </div>
+
+    <hr />
+
+    <h3 class="productos-title" style="font-size:20px;">Productos Ingresados</h3>
+
+    <!-- TABLA DE PRODUCTOS -->
+    <div class="table-scroll">
+        <table class="table-modern">
+
+            <thead>
+                <tr>
+                    <th>Código</th>
+                    <th>Nombre del Producto</th>
+                    <th>Cantidad</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model.Productos != null && Model.Productos.Any())
+                {
+                    foreach (var p in Model.Productos)
+                    {
+                        <tr>
+                            <td>@p.CodigoProducto</td>
+                            <td>@p.NombreProducto</td>
+                            <td>@p.Cantidad</td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="3" class="text-center text-muted">
+                            No hay productos registrados en esta compra.
+                        </td>
+                    </tr>
+                }
+            </tbody>
+
+        </table>
+    </div>
+
+    <div class="acciones" style="margin-top:20px;">
+        <a href="@Url.Action("Index","Compras")" class="btn-modern btn-cancel">
+            ← Volver al listado
+        </a>
+    </div>
+
+</div>

@@ -1,0 +1,92 @@
+﻿@model NovaOnline_Admin_Web.Models.Compras.CompraListadoViewModel
+
+@{
+    ViewData["Title"] = "Compras";
+}
+
+<link rel="stylesheet" href="~/css/productos.css" />
+
+<div class="productos-container">
+
+    <!-- TÍTULO -->
+    <h2 class="productos-title">Compras Registradas</h2>
+
+    <!-- MENSAJE -->
+    @if (!string.IsNullOrWhiteSpace(Model.Mensaje))
+    {
+        <div class="alert alert-info">@Model.Mensaje</div>
+    }
+
+    <!-- FILTROS (BUSCADOR + ORDEN) -->
+    <form id="formFiltros" method="get" class="productos-filtros">
+
+        <input type="text"
+               id="filtroBuscador"
+               name="filtro"
+               placeholder="Buscar por empresa, cédula o número..."
+               value="@Model.Filtro" />
+
+        <select id="ordenSelect" name="orden" class="select-orden">
+            <option value="">Ordenar por...</option>
+            <option value="empresa" selected="@(Model.Orden == "empresa")">Empresa</option>
+            <option value="fecha" selected="@(Model.Orden == "fecha")">Fecha</option>
+            <option value="numero" selected="@(Model.Orden == "numero")">Número Ingreso</option>
+
+        </select>
+
+        <a href="@Url.Action("Nuevo", "Compras")" class="btn-modern btn-new">
+            + Nueva Compra
+        </a>
+    </form>
+
+    <!-- TABLA CON SCROLL -->
+    <div class="table-scroll">
+        <table class="table-modern">
+            <thead>
+                <tr>
+                    <th>Número Ingreso</th>
+                    <th>Fecha</th>
+                    <th>Cédula Jurídica</th>
+                    <th>Empresa</th>
+                    <th>Acciones</th>   <!-- 🔵 AGREGADO -->
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model.Lista != null && Model.Lista.Any())
+                {
+                    foreach (var item in Model.Lista)
+                    {
+                        <tr>
+                            <td>@item.NumeroIngreso</td>
+                            <td>@item.FechaCompra</td>
+                            <td>@item.CedulaJuridica</td>
+                            <td>@item.NombreEmpresa</td>
+
+                            <!-- 🔵 BOTÓN VER DETALLE -->
+                            <td>
+                                <a href="@Url.Action("Detalle", "Compras", new { id = item.NumeroIngreso })"
+                                   class="btn-warning-modern btn-accion">
+                                    Ver Detalle
+                                </a>
+
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="5" class="text-center text-muted">
+                            No hay compras registradas.
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+    </div>
+
+</div>
+
+<script src="~/js/productos.js"></script>

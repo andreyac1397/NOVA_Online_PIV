@@ -1,0 +1,143 @@
+﻿@model NovaOnline_Admin_Web.Models.Proveedores.ProveedorListadoViewModel
+
+@{
+    ViewData["Title"] = "Proveedores";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/proveedores.css" />
+}
+
+@section Scripts {
+    <script src="~/js/proveedores.js"></script>
+}
+
+<div class="proveedores-container">
+
+    <!-- MENSAJE (TempData) -->
+    @if (TempData["Mensaje"] != null)
+    {
+        <div class="alert alert-info mb-3">
+            @TempData["Mensaje"]
+        </div>
+    }
+
+    <!-- TÍTULO + BOTÓN NUEVO -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="proveedores-title">Gestión de Proveedores</h2>
+
+        <a asp-action="Nuevo" class="btn btn-modern btn-new">
+            + Nuevo proveedor
+        </a>
+    </div>
+
+    <!-- FILTROS (BUSCADOR + ORDENAMIENTO) -->
+    <form id="formFiltros" method="get" asp-action="Index" class="proveedores-filtros">
+
+        @* VARIABLES PARA NO GENERAR ERRORES *@
+        @{
+            string selectedAsc = Model.OrdenActual == "nombre_asc" ? "selected" : "";
+            string selectedDesc = Model.OrdenActual == "nombre_desc" ? "selected" : "";
+        }
+
+        <!-- Buscador -->
+        <input id="filtroBuscador"
+               type="text"
+               name="filtro"
+               value="@Model.Filtro"
+               placeholder="Buscar por cédula, empresa, contacto, teléfono, correo o estado..." />
+
+        <!-- Ordenamiento -->
+        <select id="ordenSelect" name="orden" class="select-orden">
+            <option value="">Ordenar por...</option>
+            <option value="nombre_asc" @@selectedAsc>Nombre A → Z</option>
+            <option value="nombre_desc" @@selectedDesc>Nombre Z → A</option>
+        </select>
+
+        <!-- Botón buscar -->
+        <button type="submit" class="btn btn-modern">Buscar</button>
+
+        <!-- Botón limpiar -->
+        <a asp-action="Index" class="btn btn-secondary">Limpiar</a>
+
+    </form>
+
+    <!-- TABLA CON SCROLL -->
+    <div class="table-scroll">
+        <table class="table-modern">
+            <thead>
+                <tr>
+                    <th class="col-cedula">Cédula Jurídica</th>
+                    <th class="col-empresa">Empresa</th>
+                    <th class="col-contacto">Contacto</th>
+                    <th class="col-telefono">Teléfono</th>
+                    <th class="col-correo">Correo</th>
+                    <th class="col-estado">Estado</th>
+                    <th class="col-acciones">Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.Proveedores != null && Model.Proveedores.Any())
+                {
+                    foreach (var p in Model.Proveedores)
+                    {
+                        string textoEstado = p.Estado?.Trim() == "1"
+                        ? "Activo"
+                        : "Inactivo";
+
+                        <tr>
+                            <td>@p.CedulaJuridica</td>
+                            <td>@p.NombreEmpresa</td>
+                            <td>@p.NombreContacto</td>
+                            <td>@p.Telefono</td>
+                            <td>@p.Correo</td>
+                            <td>@textoEstado</td>
+
+                            <td>
+                                <!-- MODIFICAR -->
+                                <a asp-action="Modificar"
+                                   asp-route-id="@p.CedulaJuridica"
+                                   class="btn btn-accion btn-warning-modern btn-modificar">
+                                    Modificar
+                                </a>
+
+                                <!-- ACTIVAR / INACTIVAR -->
+                                <form asp-action="CambiarEstado"
+                                      method="post"
+                                      style="display:inline;">
+
+                                    <input type="hidden" name="CedulaJuridica" value="@p.CedulaJuridica" />
+
+                                    @if (p.Estado == "1")  // Activo
+                                    {
+                                        <button type="submit"
+                                                class="btn btn-accion btn-danger btn-inactivar">
+                                            Inactivar
+                                        </button>
+                                    }
+                                    else  // Inactivo
+                                    {
+                                        <button type="submit"
+                                                class="btn btn-accion btn-success btn-activar">
+                                            Activar
+                                        </button>
+                                    }
+                                </form>
+                            </td>
+
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="7" class="text-center">
+                            No hay proveedores registrados.
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+</div>

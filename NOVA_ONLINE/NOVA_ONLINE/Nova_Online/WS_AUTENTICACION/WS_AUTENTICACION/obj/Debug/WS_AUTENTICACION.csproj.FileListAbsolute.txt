@@ -1,0 +1,372 @@
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.dll.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.pdb
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.exe
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.exe.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.rsp
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.exe
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.exe.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.rsp
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.AppContext.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Console.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.Compression.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Net.Http.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Net.Sockets.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.ValueTuple.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XPath.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.exe
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.exe.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.rsp
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\VBCSCompiler.exe
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\DnsClient.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Win32.Registry.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Bson.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Driver.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\SharpCompress.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Snappier.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Buffers.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Memory.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Numerics.Vectors.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.AccessControl.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.Principal.Windows.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Text.Encoding.CodePages.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\ZstdSharp.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\DnsClient.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Win32.Registry.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Bson.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Driver.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Snappier.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Buffers.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Memory.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Numerics.Vectors.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.AccessControl.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.Principal.Windows.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Text.Encoding.CodePages.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.csproj.AssemblyReference.cache
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.csproj.CoreCompileInputs.cache
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTEN.384E3416.Up2Date
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.pdb
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Newtonsoft.Json.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION\WS_AUTENTICACION\bin\Newtonsoft.Json.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.dll.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.pdb
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.exe
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.exe.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.rsp
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.exe
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.exe.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.rsp
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.AppContext.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Console.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.Compression.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Net.Http.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Net.Sockets.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.ValueTuple.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XPath.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.exe
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.exe.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.rsp
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\VBCSCompiler.exe
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\DnsClient.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Win32.Registry.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Bson.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Driver.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Newtonsoft.Json.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\SharpCompress.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Snappier.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Buffers.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Memory.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Numerics.Vectors.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.AccessControl.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.Principal.Windows.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Text.Encoding.CodePages.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\ZstdSharp.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\DnsClient.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Win32.Registry.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Bson.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Driver.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Newtonsoft.Json.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Snappier.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Buffers.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Memory.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Numerics.Vectors.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.AccessControl.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.Principal.Windows.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Text.Encoding.CodePages.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.csproj.AssemblyReference.cache
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.csproj.CoreCompileInputs.cache
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTEN.384E3416.Up2Date
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.dll
+C:\Users\stuar\Downloads\WFC\WS_AUTENTICACION v2.0\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.pdb
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.dll.config
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.pdb
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.exe
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.exe.config
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.rsp
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.exe
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.exe.config
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.rsp
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.AppContext.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Console.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.Compression.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Net.Http.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Net.Sockets.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.ValueTuple.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XPath.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.exe
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.exe.config
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.rsp
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\VBCSCompiler.exe
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\DnsClient.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Win32.Registry.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Bson.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Driver.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Newtonsoft.Json.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\SharpCompress.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Snappier.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Buffers.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Memory.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Numerics.Vectors.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.AccessControl.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.Principal.Windows.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Text.Encoding.CodePages.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\ZstdSharp.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\DnsClient.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Win32.Registry.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Bson.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Driver.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Newtonsoft.Json.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Snappier.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Buffers.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Memory.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Numerics.Vectors.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.AccessControl.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.Principal.Windows.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Text.Encoding.CodePages.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.csproj.AssemblyReference.cache
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.csproj.CoreCompileInputs.cache
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTEN.384E3416.Up2Date
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.dll
+C:\Users\stuar\Downloads\WS_AUTH\WS_AUTENTICACION\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.pdb
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.dll.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\WS_AUTENTICACION.pdb
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.exe.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csc.rsp
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.exe.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\csi.rsp
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.AppContext.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Console.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.Compression.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Net.Http.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Net.Sockets.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.ValueTuple.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XPath.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.exe.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\vbc.rsp
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\VBCSCompiler.exe
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\DnsClient.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Win32.Registry.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Bson.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Driver.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Newtonsoft.Json.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\SharpCompress.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Snappier.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Buffers.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Memory.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Numerics.Vectors.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.AccessControl.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.Principal.Windows.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Text.Encoding.CodePages.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Threading.Tasks.Extensions.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\ZstdSharp.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\DnsClient.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Extensions.Logging.Abstractions.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.Win32.Registry.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Bson.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\MongoDB.Driver.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Newtonsoft.Json.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Snappier.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Buffers.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Memory.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Numerics.Vectors.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.AccessControl.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Security.Principal.Windows.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Text.Encoding.CodePages.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\System.Threading.Tasks.Extensions.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.csproj.AssemblyReference.cache
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.csproj.CoreCompileInputs.cache
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTEN.384E3416.Up2Date
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_AUTENTICACION\WS_AUTENTICACION\obj\Debug\WS_AUTENTICACION.pdb

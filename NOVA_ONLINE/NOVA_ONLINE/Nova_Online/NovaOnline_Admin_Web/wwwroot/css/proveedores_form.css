@@ -1,0 +1,102 @@
+﻿/* ============================================
+   FORMULARIOS MODERNOS DE PROVEEDORES
+   (basado en productos_form.css)
+   ============================================ */
+
+/* Contenedor principal */
+.nuevo-container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    animation: fadeIn 0.3s ease-out;
+}
+
+/* Título */
+.nuevo-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Cada grupo */
+.form-group-modern {
+    margin-bottom: 18px;
+}
+
+/* Etiquetas */
+.label-modern {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #34495e;
+}
+
+/* Inputs */
+.input-modern {
+    width: 100%;
+    padding: 11px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    transition: all 0.2s ease;
+}
+
+    .input-modern:focus {
+        border-color: #3498db;
+        box-shadow: 0 0 6px rgba(52,152,219,0.4);
+        outline: none;
+    }
+
+/* Botones */
+.acciones {
+    margin-top: 25px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+.btn-save {
+    background: #2ecc71;
+    padding: 10px 20px;
+    color: white;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    transition: 0.2s;
+}
+
+    .btn-save:hover {
+        background: #27ae60;
+    }
+
+.btn-cancel {
+    background: #bdc3c7;
+    padding: 10px 20px;
+    color: #2c3e50;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+    .btn-cancel:hover {
+        background: #aeb6bf;
+    }
+
+/* Animación */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

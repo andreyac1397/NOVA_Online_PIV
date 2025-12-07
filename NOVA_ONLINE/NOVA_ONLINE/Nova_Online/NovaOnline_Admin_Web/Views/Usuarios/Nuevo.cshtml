@@ -1,0 +1,82 @@
+﻿@model WebNovaOnline.Models.Usuarios.UsuarioCrearModel
+
+@{
+    ViewData["Title"] = "Nuevo Usuario";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/productos_form.css" />
+}
+
+<div class="nuevo-container">
+
+    <h2 class="nuevo-title">Registrar Usuario</h2>
+
+    <!-- MOSTRAR ERRORES -->
+    @if (!ViewData.ModelState.IsValid && ViewData.ModelState.Count > 0)
+    {
+        <div class="alert alert-danger mb-3">
+            <ul>
+                @foreach (var error in ViewData.ModelState.Values.SelectMany(v => v.Errors))
+                {
+                    <li>@error.ErrorMessage</li>
+                }
+            </ul>
+        </div>
+    }
+
+    <form method="post" asp-action="Crear">
+
+        <!-- Identificación -->
+        <div class="form-group-modern">
+            <label class="label-modern">Identificación</label>
+            <input asp-for="Identificacion" class="input-modern" maxlength="20" required />
+        </div>
+
+        <!-- Nombre -->
+        <div class="form-group-modern">
+            <label class="label-modern">Nombre</label>
+            <input asp-for="Nombre" class="input-modern" maxlength="60" required />
+        </div>
+
+        <!-- Primer Apellido -->
+        <div class="form-group-modern">
+            <label class="label-modern">Primer Apellido</label>
+            <input asp-for="PrimerApellido" class="input-modern" maxlength="60" required />
+        </div>
+
+        <!-- Segundo Apellido -->
+        <div class="form-group-modern">
+            <label class="label-modern">Segundo Apellido</label>
+            <input asp-for="SegundoApellido" class="input-modern" maxlength="60" required />
+        </div>
+
+        <!-- Correo -->
+        <div class="form-group-modern">
+            <label class="label-modern">Correo Electrónico</label>
+            <input asp-for="Correo" type="email" class="input-modern" maxlength="120" required />
+        </div>
+
+        <!-- Usuario -->
+        <div class="form-group-modern">
+            <label class="label-modern">Usuario</label>
+            <input asp-for="Usuario" class="input-modern" maxlength="50" required />
+        </div>
+
+        <!-- Tipo (Rol) -->
+        <div class="form-group-modern">
+            <label class="label-modern">Tipo de Usuario / Rol</label>
+            <select asp-for="Tipo" class="input-modern">
+                <option value="1">Administrador</option>
+                <option value="2">Usuario Regular</option>
+            </select>
+        </div>
+
+        <div class="acciones">
+            <button type="submit" class="btn-save">Guardar</button>
+            <a href="@Url.Action("Index")" class="btn-cancel">Cancelar</a>
+        </div>
+
+    </form>
+
+</div>

@@ -1,0 +1,248 @@
+{
+  "FechaBitacora": "2025-11-11 02:03:47",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:03:49",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:03:59",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:04:02",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:04:07",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:04:08",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:05:44",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:05:45",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "D8EJAqVP/PQIaUnpmQDug9ozFem1k8dYf+AzEwqJ/RU=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:07:20",
+  "Metodo": "CrearUsuario",
+  "Usuario": "PUPVwVl1ZjS+K31qFEST+Q==",
+  "Solicitud": "yJlavPWoDs/VhtqnShrDcgzCulBz+7MYporn7w7A4yZcHeMvjyMX4Zc0N2fYRRDeUdNcJ103I7DVTb1R7J8Ypw==",
+  "Respuesta": "{\"Resultado\":true,\"Mensaje\":\"Usuario creado exitosamente\"}"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:07:43",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "jmNHHSkdm9UpC36LRLoXrw==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:07:44",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "jmNHHSkdm9UpC36LRLoXrw==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:27:26",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:27:29",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:27:36",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "Mbh4SyQqxxJaBznxwMCRzQAS4ySJmYmA+HIzwuXAQ08=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:27:39",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "Mbh4SyQqxxJaBznxwMCRzQAS4ySJmYmA+HIzwuXAQ08=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:27:57",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:28:01",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:28:05",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "jmNHHSkdm9UpC36LRLoXrw==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:28:06",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "jmNHHSkdm9UpC36LRLoXrw==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:34:02",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "jmNHHSkdm9UpC36LRLoXrw==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 02:34:03",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "jmNHHSkdm9UpC36LRLoXrw==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:35:23",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "jmNHHSkdm9UpC36LRLoXrw==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:35:26",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "6VeZ+eMqPCG4uFvUyeMFcoIkgtmgX3CSP3mOSA5k/PM=",
+  "Solicitud": "jmNHHSkdm9UpC36LRLoXrw==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:43:40",
+  "Metodo": "CrearUsuario",
+  "Usuario": "PUPVwVl1ZjS+K31qFEST+Q==",
+  "Solicitud": "w+oHhjmnB6l9fB46iQEm1vKJwzuHrPmUkf3cjCR6RKBneNitHiLTknmqADJTHvuYc4nNI6zQF0mPCetUejTNxQ==",
+  "Respuesta": "{\"Resultado\":true,\"Mensaje\":\"Usuario creado exitosamente\"}"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:45:21",
+  "Metodo": "CrearUsuario",
+  "Usuario": "PUPVwVl1ZjS+K31qFEST+Q==",
+  "Solicitud": "B2f1e6ZSHtwpqLYeMeueJs0TA+VS3G49e1BVa+juod8SVlh5MFHOjoYpp5rhB2JxJl0QCF5wUWc2VHc5gKDz8w==",
+  "Respuesta": "{\"Resultado\":true,\"Mensaje\":\"Usuario creado exitosamente\"}"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:46:45",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "NQnBOTbKh2U10pSMJKogYZCMNH0U0kwU+L3LGFbIv3c=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:46:47",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "NQnBOTbKh2U10pSMJKogYZCMNH0U0kwU+L3LGFbIv3c=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:48:17",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "NQnBOTbKh2U10pSMJKogYZCMNH0U0kwU+L3LGFbIv3c=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:48:22",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "NQnBOTbKh2U10pSMJKogYZCMNH0U0kwU+L3LGFbIv3c=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:49:00",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "NQnBOTbKh2U10pSMJKogYZCMNH0U0kwU+L3LGFbIv3c=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---
+{
+  "FechaBitacora": "2025-11-11 10:49:01",
+  "Metodo": "AutenticarUsuario",
+  "Usuario": "NQnBOTbKh2U10pSMJKogYZCMNH0U0kwU+L3LGFbIv3c=",
+  "Solicitud": "vT9Fb20GJhnjEpZxeYvzVg==",
+  "Respuesta": "Procesado"
+}
+---

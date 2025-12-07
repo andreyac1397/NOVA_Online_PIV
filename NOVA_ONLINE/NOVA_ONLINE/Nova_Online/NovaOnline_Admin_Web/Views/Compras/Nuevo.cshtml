@@ -1,0 +1,117 @@
+﻿@model NovaOnline_Admin_Web.Models.Compras.CompraModel
+
+@{
+    ViewData["Title"] = "Nueva Compra";
+}
+
+<link rel="stylesheet" href="~/css/productos.css" />
+<link rel="stylesheet" href="~/css/productos_form.css" />
+
+<style>
+    /* PANEL DE ERRORES MODERNO */
+    .error-panel {
+        background: #ffe5e5;
+        border-left: 5px solid #e74c3c;
+        padding: 15px 20px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        animation: fadeIn 0.3s ease-out;
+    }
+
+    .error-panel ul {
+        margin: 0;
+        padding-left: 20px;
+        color: #c0392b;
+        font-weight: 600;
+    }
+
+    /* Inputs con borde rojo en error */
+    .input-error {
+        border-color: #e74c3c !important;
+        box-shadow: 0 0 6px rgba(231, 76, 60, 0.4);
+    }
+</style>
+
+<div class="nuevo-container">
+
+    <h2 class="nuevo-title">Registrar Nueva Compra</h2>
+
+    <!-- ERRORES DE VALIDACIÓN -->
+    @if (ViewBag.Errores != null)
+    {
+        <div class="error-panel">
+            <ul>
+                @foreach (var err in (List<string>)ViewBag.Errores)
+                {
+                    <li>@err</li>
+                }
+            </ul>
+        </div>
+    }
+
+    <form asp-action="Nuevo" method="post">
+
+        <!-- Número de Ingreso -->
+        <div class="form-group-modern">
+            <label class="label-modern">Número de Ingreso</label>
+            <input type="text"
+                   name="NumeroIngreso"
+                   value="@Model?.NumeroIngreso"
+                   class="input-modern"
+                   placeholder="Ej: 0000001234"
+                   maxlength="10"
+                   oninput="this.value = this.value.replace(/[^0-9]/g, '').slice(0, 10);" />
+
+        </div>
+
+        <!-- Fecha de Compra -->
+        <div class="form-group-modern">
+            <label class="label-modern">Fecha de Compra (dd/MM/yyyy)</label>
+            <input type="text"
+                   name="FechaCompra"
+                   value="@Model?.FechaCompra"
+                   class="input-modern @(ViewBag.Errores != null && ViewBag.Errores.ToString().Contains("fecha") ? "input-error" : "")"
+                   placeholder="Ej: 05/12/2025" />
+        </div>
+
+        <!-- Cédula Jurídica -->
+        <div class="form-group-modern">
+            <label class="label-modern">Cédula Jurídica del Proveedor</label>
+            <input type="text"
+                   name="CedulaJuridica"
+                   value="@Model?.CedulaJuridica"
+                   class="input-modern @(ViewBag.Errores != null && ViewBag.Errores.ToString().Contains("cédula") ? "input-error" : "")"
+                   placeholder="Ej: 3012203344" />
+        </div>
+
+        <!-- Código de Producto -->
+        <div class="form-group-modern">
+            <label class="label-modern">Código del Producto (10 dígitos)</label>
+            <input type="text"
+                   name="CodigoProducto"
+                   value="@Model?.CodigoProducto"
+                   class="input-modern @(ViewBag.Errores != null && ViewBag.Errores.ToString().Contains("producto") ? "input-error" : "")"
+                   placeholder="Ej: 0000001234" />
+        </div>
+
+        <!-- Cantidad -->
+        <div class="form-group-modern">
+            <label class="label-modern">Cantidad</label>
+            <input type="text"
+                   name="Cantidad"
+                   value="@Model?.Cantidad"
+                   class="input-modern @(ViewBag.Errores != null && ViewBag.Errores.ToString().Contains("cantidad") ? "input-error" : "")"
+                   placeholder="Ej: 50" />
+        </div>
+
+        <!-- Botones -->
+        <div class="acciones">
+            <button type="submit" class="btn-save">Registrar</button>
+
+            <a href="@Url.Action("Index", "Compras")"
+               class="btn-cancel">Cancelar</a>
+        </div>
+
+    </form>
+
+</div>

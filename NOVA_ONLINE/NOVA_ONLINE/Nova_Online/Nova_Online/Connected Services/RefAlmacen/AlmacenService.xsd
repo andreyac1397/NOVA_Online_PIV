@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/WS_Almacen" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/WS_Almacen" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="MantenerProductoRequest">
+    <xs:sequence>
+      <xs:element name="NombreProducto" nillable="true" type="xs:string" />
+      <xs:element name="NumeroProducto" nillable="true" type="xs:string" />
+      <xs:element name="Precio" type="xs:decimal" />
+      <xs:element name="TipoTransaccion" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MantenerProductoRequest" nillable="true" type="tns:MantenerProductoRequest" />
+  <xs:complexType name="MantenerProductoResponse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Mensaje" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Resultado" type="xs:boolean" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MantenerProductoResponse" nillable="true" type="tns:MantenerProductoResponse" />
+</xs:schema>

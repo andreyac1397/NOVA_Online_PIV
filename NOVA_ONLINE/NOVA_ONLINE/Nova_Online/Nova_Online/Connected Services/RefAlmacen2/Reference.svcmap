@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="7756b53c-79de-4bf6-bc07-f118bb739099" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>false</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:18975/Almacen2Service.svc?wsdl" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Almacen2Service.xsd" MetadataType="Schema" ID="69f22147-8cc6-4899-b91a-dae3659a45d9" SourceId="1" SourceUrl="http://localhost:18975/Almacen2Service.svc?xsd=xsd0" />
+    <MetadataFile FileName="Almacen2Service1.xsd" MetadataType="Schema" ID="b5f5d417-4ac1-4144-ad6e-8f67e35157fb" SourceId="1" SourceUrl="http://localhost:18975/Almacen2Service.svc?xsd=xsd1" />
+    <MetadataFile FileName="Almacen2Service2.xsd" MetadataType="Schema" ID="9520b9d3-10f3-4314-a14c-75b4a8e2b0ea" SourceId="1" SourceUrl="http://localhost:18975/Almacen2Service.svc?xsd=xsd2" />
+    <MetadataFile FileName="Almacen2Service.wsdl" MetadataType="Wsdl" ID="24c77995-c4d5-4e73-bd91-e6a19bc52b7c" SourceId="1" SourceUrl="http://localhost:18975/Almacen2Service.svc?wsdl=wsdl0" />
+    <MetadataFile FileName="Almacen2Service1.wsdl" MetadataType="Wsdl" ID="0bcc4c22-6eba-465f-9bba-fd590dd9acab" SourceId="1" SourceUrl="http://localhost:18975/Almacen2Service.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

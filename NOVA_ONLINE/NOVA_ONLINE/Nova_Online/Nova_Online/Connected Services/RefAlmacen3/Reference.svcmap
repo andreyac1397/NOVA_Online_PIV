@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="e198f045-53af-4bbc-afa0-b0e53ed80f6b" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:56740/ServicioCompras.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="ServicioCompras.wsdl" MetadataType="Wsdl" ID="19d28530-64bf-424f-b6d9-78c1d457137c" SourceId="1" SourceUrl="http://localhost:56740/ServicioCompras.svc?wsdl" />
+    <MetadataFile FileName="ServicioCompras.xsd" MetadataType="Schema" ID="e9a7da08-13bb-4322-bb56-b04582160572" SourceId="1" SourceUrl="http://localhost:56740/ServicioCompras.svc?xsd=xsd2" />
+    <MetadataFile FileName="ServicioCompras1.xsd" MetadataType="Schema" ID="16e3f3f5-18af-40e1-8074-eb9d219c0a66" SourceId="1" SourceUrl="http://localhost:56740/ServicioCompras.svc?xsd=xsd0" />
+    <MetadataFile FileName="ServicioCompras2.xsd" MetadataType="Schema" ID="eb4edc4c-a5d4-4087-8faa-e4184b5d6164" SourceId="1" SourceUrl="http://localhost:56740/ServicioCompras.svc?xsd=xsd1" />
+    <MetadataFile FileName="ServicioCompras.disco" MetadataType="Disco" ID="daac87bd-1fcf-4c36-80b1-ec299c51fa76" SourceId="1" SourceUrl="http://localhost:56740/ServicioCompras.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

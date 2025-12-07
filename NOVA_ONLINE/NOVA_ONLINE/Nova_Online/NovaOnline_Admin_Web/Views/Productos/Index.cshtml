@@ -1,0 +1,100 @@
+﻿@model NovaOnline_Admin_Web.Models.Productos.ProductoListadoViewModel
+
+@{
+    ViewData["Title"] = "Productos";
+}
+
+<div class="productos-container">
+
+    <h2 class="productos-title">Mantenimiento de Productos</h2>
+
+    @if (!string.IsNullOrWhiteSpace(Model.Mensaje))
+    {
+        <div class="alert @(Model.Mensaje.StartsWith("Error") ? "alert-danger" : "alert-success")">
+            @Model.Mensaje
+        </div>
+    }
+
+
+    <!-- FILTROS SUPERIORES -->
+    <form id="formFiltros" method="get" class="productos-filtros">
+
+        <!-- Buscador -->
+        <input id="filtroBuscador"
+               type="text"
+               name="filtro"
+               value="@Model.Filtro"
+               placeholder="Buscar por código o nombre"
+               class="form-control" />
+
+        <!-- Orden -->
+        <select id="ordenSelect" name="orden" class="select-orden">
+            <option value="">Ordenar por...</option>
+            <option value="nombre_asc">Nombre A → Z</option>
+            <option value="nombre_desc">Nombre Z → A</option>
+            <option value="codigo_asc">Código A → Z</option>
+            <option value="codigo_desc">Código Z → A</option>
+        </select>
+
+        <!-- Botón buscar -->
+        <button class="btn-modern" type="submit">Buscar</button>
+
+        <!-- Botón limpiar -->
+        <a href="@Url.Action("Index")" class="btn btn-secondary">Limpiar</a>
+
+        <!-- Botón nuevo -->
+        <a href="@Url.Action("Nuevo")" class="btn-modern btn-new">Nuevo</a>
+
+    </form>
+
+    <!-- CONTENEDOR DEL SCROLL -->
+    <div class="table-scroll">
+
+        <!-- TABLA MODERNA -->
+        <table class="table-modern">
+
+            <thead>
+                <tr>
+                    <th class="col-codigo">Código</th>
+                    <th class="col-nombre">Nombre</th>
+                    <th class="col-existencia">Existencia</th>
+                    <th class="col-precio">Precio</th>
+                    <th class="col-acciones">Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @if (Model.Productos != null && Model.Productos.Length > 0)
+                {
+                    foreach (var p in Model.Productos)
+                    {
+                        <tr>
+                            <td class="col-codigo">@p.Codigo</td>
+                            <td class="col-nombre">@p.Nombre</td>
+                            <td class="col-existencia">@p.Existencia</td>
+                            <td class="col-precio">₡@p.Precio.ToString("N2")</td>
+                            <td class="col-acciones">
+                                <a href="@Url.Action("Modificar", new { id = p.Codigo })"
+                                   class="btn-warning-modern btn-accion">
+                                    Modificar
+                                </a>
+                            </td>
+                        </tr>
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="5" class="text-center text-muted py-3">
+                            No hay productos registrados.
+                        </td>
+                    </tr>
+                }
+            </tbody>
+
+        </table>
+
+    </div> <!-- FIN SCROLL -->
+</div>
+
+<script src="~/js/productos.js"></script>

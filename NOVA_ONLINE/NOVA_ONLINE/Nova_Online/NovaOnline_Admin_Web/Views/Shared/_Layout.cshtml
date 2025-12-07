@@ -1,0 +1,238 @@
+﻿@using Microsoft.AspNetCore.Http
+@inject IHttpContextAccessor HttpContextAccessor
+@{
+    var tipoUsuario = HttpContextAccessor.HttpContext.Session.GetInt32("TipoUsuario") ?? 0;
+    var nombreUsuario = HttpContextAccessor.HttpContext.Session.GetString("NombreUsuario") ?? "";
+}
+
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="es" class="h-full antialiased">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewData["Title"] - Nova Online Admin</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- CSS de productos -->
+    <link rel="stylesheet" href="~/css/productos.css" />
+
+    <style>
+        /* Estilo Glass Oscuro */
+        .glass-dark {
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            background: rgba(30, 33, 40, 0.70) !important;
+        }
+
+        .sidebar-dark {
+            background: rgba(25, 28, 34, 0.85);
+            backdrop-filter: blur(12px);
+        }
+
+        .footer-dark {
+            background: #1A1C20;
+        }
+
+        /* Animación mensaje bienvenida */
+        keyframes fadeIn {
+            from
+
+        {
+            opacity: 0;
+            transform: translateY(-3px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        }
+
+        .animate-welcome {
+            animation: fadeIn 0.8s ease-out forwards;
+        }
+    </style>
+
+
+
+    @RenderSection("Styles", required: false)
+</head>
+
+<body class="h-full bg-gradient-to-br from-blue-50 via-white to-slate-100 text-slate-700">
+
+    <!-- ======================= -->
+    <!--       HEADER            -->
+    <!-- ======================= -->
+    <header class="fixed inset-x-0 top-0 z-50 flex items-center justify-between
+                   px-4 py-3 glass-dark border-b border-[#2A2E37] text-gray-200">
+
+        <div class="flex items-center gap-3">
+            <!-- Botón móvil -->
+            <button id="menuBtn"
+                    class="lg:hidden rounded-lg p-2 border border-gray-600">
+                <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-width="2" d="M3 6h18M3 12h18M3 18h18"
+                          stroke-linecap="round" />
+                </svg>
+            </button>
+
+            <span class="text-lg font-bold tracking-tight">Nova Online - Admin</span>
+        </div>
+
+        <!-- DERECHA DEL HEADER -->
+        <div class="flex items-center gap-4">
+
+            <!-- 🔥 Mensaje de bienvenida con animación -->
+            <div class="text-sm font-semibold text-gray-200 animate-welcome">
+                Bienvenido, @HttpContextAccessor.HttpContext.Session.GetString("NombreUsuario")
+            </div>
+
+
+
+
+            <!-- Botón de modo oscuro -->
+            <button id="modeBtn"
+                    class="rounded-full px-3 py-1 text-xs font-semibold border border-gray-500
+                           hover:bg-gray-700/40 transition">
+                Modo oscuro
+            </button>
+
+        </div>
+    </header>
+
+    <!-- ======================= -->
+    <!--      LAYOUT GRID        -->
+    <!-- ======================= -->
+    <div class="pt-20 grid grid-cols-1 lg:grid-cols-[240px,1fr]">
+
+        <!-- ======================= -->
+        <!--        SIDEBAR          -->
+        <!-- ======================= -->
+        @if (tipoUsuario == 1)   // SOLO ADMIN VE EL MENÚ
+        {
+            <aside id="sidebar"
+                   class="hidden lg:block px-4 py-4 lg:sticky lg:top-20
+                  lg:h-[calc(100vh-5rem)]">
+
+                <nav class="rounded-2xl p-4 sidebar-dark ring-1 ring-gray-700 w-[240px]">
+                    <p class="px-3 pb-2 text-xs uppercase tracking-wider text-gray-400">Menú</p>
+
+                    <ul class="space-y-2 text-base">
+
+                        <li>
+                            <a asp-controller="Home" asp-action="Dashboard"
+                               class="flex items-center gap-3 px-3 py-2 rounded-xl hover:bg-gray-700/40 text-gray-200">
+                                🏠 Dashboard
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-controller="Productos" asp-action="Index"
+                               class="flex items-center gap-3 px-3 py-2 rounded-xl hover:bg-gray-700/40 text-gray-200">
+                                📦 Productos
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-controller="Proveedores" asp-action="Index"
+                               class="flex items-center gap-3 px-3 py-2 rounded-xl hover:bg-gray-700/40 text-gray-200">
+                                🏭 Proveedores
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-controller="Compras" asp-action="Index"
+                               class="flex items-center gap-3 px-3 py-2 rounded-xl hover:bg-gray-700/40 text-gray-200">
+                                📥 Ingresos de Productos
+                            </a>
+                        </li>
+
+                        <li>
+                            <a asp-controller="Usuarios" asp-action="Index"
+                               class="flex items-center gap-3 px-3 py-2 rounded-xl hover:bg-gray-700/40 text-gray-200">
+                                👤 Usuarios
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <!-- Logout -->
+                    <div class="mt-6 pt-4 border-t border-gray-700">
+                        <a asp-controller="Login" asp-action="Logout"
+                           class="flex items-center gap-3 px-3 py-2 rounded-xl
+                          text-red-400 hover:bg-red-600/10">
+                            🚪 Salir
+                        </a>
+                    </div>
+
+                </nav>
+            </aside>
+        }
+
+
+
+        <!-- ======================= -->
+        <!--       CONTENIDO         -->
+        <!-- ======================= -->
+        <main class="px-4 pb-10 text-slate-700">
+            <div class="max-w-6xl mx-auto">
+                @RenderBody()
+            </div>
+        </main>
+
+    </div>
+
+    <!-- ======================= -->
+    <!--         FOOTER          -->
+    <!-- ======================= -->
+    <footer class="footer-dark text-center py-4 text-sm text-gray-300 mt-10 border-t border-gray-700">
+
+        <div class="flex flex-col items-center gap-1">
+
+            <span class="font-semibold">Nova Online © 2025 · Programación IV</span>
+
+            <span class="text-gray-400">
+                Soporte técnico:
+                <a href="mailto:andrey.ac1397@gmail.com"
+                   class="underline hover:text-blue-400 transition">
+                    andrey.ac1397@gmail.com
+                </a>
+            </span>
+
+            <span class="text-gray-500 text-xs mt-1">
+                Desarrollado por <strong class="text-gray-300">Andrey Calderón Vega</strong>
+            </span>
+
+        </div>
+
+    </footer>
+
+    <!-- ======================= -->
+    <!--         JS              -->
+    <!-- ======================= -->
+    <script>
+        // Toggle manual de oscuro/claro
+        document.getElementById("modeBtn")?.addEventListener("click", () => {
+            document.documentElement.classList.toggle("dark");
+        });
+
+        // Sidebar móvil
+        const btn = document.getElementById("menuBtn");
+        const sidebar = document.getElementById("sidebar");
+
+        btn?.addEventListener("click", () => {
+            sidebar.classList.toggle("hidden");
+        });
+    </script>
+
+    @RenderSection("Scripts", required: false)
+</body>
+</html>

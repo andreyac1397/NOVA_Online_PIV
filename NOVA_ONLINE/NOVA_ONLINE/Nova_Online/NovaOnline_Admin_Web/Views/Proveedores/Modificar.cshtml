@@ -1,0 +1,91 @@
+﻿@model NovaOnline_Admin_Web.Models.Proveedores.ProveedorViewModel
+
+@{
+    ViewData["Title"] = "Modificar Proveedor";
+}
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/productos_form.css" />
+}
+
+<div class="nuevo-container">
+
+    <h2 class="nuevo-title">Modificar Proveedor</h2>
+
+    @if (Model.Errores != null && Model.Errores.Any())
+    {
+        <div class="alert alert-danger">
+            <ul>
+                @foreach (var err in Model.Errores)
+                {
+                    <li>@err</li>
+                }
+            </ul>
+        </div>
+    }
+
+    <form method="post" action="@Url.Action("Modificar")">
+
+        <!-- Cédula Jurídica -->
+        <div class="form-group-modern">
+            <label class="label-modern">Cédula Jurídica</label>
+            <input asp-for="Proveedor.CedulaJuridica"
+                   class="input-modern"
+                   maxlength="20"
+                   readonly />
+        </div>
+
+        <!-- Nombre Empresa -->
+        <div class="form-group-modern">
+            <label class="label-modern">Nombre de la Empresa</label>
+            <input asp-for="Proveedor.NombreEmpresa"
+                   class="input-modern"
+                   maxlength="90"
+                   required />
+        </div>
+
+        <!-- Nombre Contacto -->
+        <div class="form-group-modern">
+            <label class="label-modern">Nombre del Contacto</label>
+            <input asp-for="Proveedor.NombreContacto"
+                   class="input-modern"
+                   maxlength="90"
+                   required />
+        </div>
+
+        <!-- Teléfono -->
+        <div class="form-group-modern">
+            <label class="label-modern">Teléfono</label>
+            <input asp-for="Proveedor.Telefono"
+                   class="input-modern"
+                   maxlength="20"
+                   required />
+        </div>
+
+        <!-- Correo -->
+        <div class="form-group-modern">
+            <label class="label-modern">Correo Electrónico</label>
+            <input asp-for="Proveedor.Correo"
+                   type="email"
+                   class="input-modern"
+                   maxlength="120"
+                   required />
+        </div>
+
+        <!-- Estado -->
+        <div class="form-group-modern">
+            <label class="label-modern">Estado</label>
+            <select asp-for="Proveedor.Estado" class="input-modern">
+                <option value="1">Activo</option>
+                <option value="2">Inactivo</option>
+            </select>
+        </div>
+
+        <div class="acciones">
+            <button class="btn-save" type="submit">Guardar Cambios</button>
+            <a href="@Url.Action("Index")" class="btn-cancel">Cancelar</a>
+        </div>
+
+    </form>
+
+</div>

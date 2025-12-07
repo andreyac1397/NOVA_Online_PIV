@@ -1,0 +1,2886 @@
+[
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "05/10/2025 14:34:28"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "05/10/2025 14:35:11"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "011023654",
+            "precio": 500,
+            "resultado_bd": "EXITOSO",
+            "nombre": "bombones paguete tres por uno"
+        },
+        "FechaBitacora": "05/10/2025 14:35:48"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "06/10/2025 20:04:46"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234569874",
+            "precio": 23500,
+            "resultado_bd": "EXITOSO",
+            "nombre": "set de skin care"
+        },
+        "FechaBitacora": "06/10/2025 20:06:13"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "07/10/2025 10:38:47"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000005",
+            "precio": 1750000,
+            "resultado_bd": "EXITOSO",
+            "nombre": "Chocolates"
+        },
+        "FechaBitacora": "07/10/2025 10:43:32"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000005",
+            "precio": 50,
+            "resultado_bd": "EXITOSO",
+            "nombre": "chocolates"
+        },
+        "FechaBitacora": "07/10/2025 10:46:13"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000007",
+            "precio": 50,
+            "resultado_bd": "EXITOSO",
+            "nombre": "42544"
+        },
+        "FechaBitacora": "07/10/2025 10:47:19"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 00:04:17"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 00:14:36"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000002",
+            "precio": 30000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "Monitor"
+        },
+        "FechaBitacora": "08/11/2025 00:15:12"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000002",
+            "precio": 15000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "Monitor"
+        },
+        "FechaBitacora": "08/11/2025 00:16:35"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 01:05:56"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567890",
+            "precio": 50000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "Teclado MSI"
+        },
+        "FechaBitacora": "08/11/2025 01:06:50"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 01:19:31"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567890",
+            "precio": 35000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "Teclado Red dragon"
+        },
+        "FechaBitacora": "08/11/2025 01:20:31"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 15:07:48"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 15:18:51"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000001238",
+            "precio": 10000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "Mouse Red"
+        },
+        "FechaBitacora": "08/11/2025 15:21:25"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 21:16:06"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 21:46:34"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 21:54:24"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 22:03:33"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 22:18:46"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 22:30:53"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 22:33:16"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "08/11/2025 22:36:36"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "09/11/2025 00:27:37"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000087",
+            "precio": 900000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "pc gamer"
+        },
+        "FechaBitacora": "09/11/2025 00:32:32"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000087",
+            "precio": 0,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "pc gamer MSI"
+        },
+        "FechaBitacora": "09/11/2025 00:36:04"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000087",
+            "precio": 0,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "pc gamer MSI"
+        },
+        "FechaBitacora": "09/11/2025 00:36:40"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000087",
+            "precio": 0,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "pc gamer MSI"
+        },
+        "FechaBitacora": "09/11/2025 00:37:05"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567890",
+            "precio": 0,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "TECLADO HP"
+        },
+        "FechaBitacora": "09/11/2025 00:37:51"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567800",
+            "precio": 0,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "TECLADO HP222"
+        },
+        "FechaBitacora": "09/11/2025 00:38:24"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000033",
+            "precio": 9000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "pc hp"
+        },
+        "FechaBitacora": "09/11/2025 00:39:44"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567890",
+            "precio": 1000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "teclado azul hp"
+        },
+        "FechaBitacora": "09/11/2025 00:48:44"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567890",
+            "precio": 10000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "teclado azul hp"
+        },
+        "FechaBitacora": "09/11/2025 00:49:05"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567890",
+            "precio": 100000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "teclado azul hp"
+        },
+        "FechaBitacora": "09/11/2025 00:49:13"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567890",
+            "precio": 0,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "teclado azul hp"
+        },
+        "FechaBitacora": "09/11/2025 00:49:27"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567890",
+            "precio": 100000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "teclado azul hp"
+        },
+        "FechaBitacora": "09/11/2025 00:49:45"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1234567800",
+            "precio": 35000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "teclado azul hp"
+        },
+        "FechaBitacora": "09/11/2025 00:51:10"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000087",
+            "precio": 950000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "pc gamer msi"
+        },
+        "FechaBitacora": "09/11/2025 00:51:37"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "10/11/2025 01:10:20"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0987654321",
+            "precio": 100000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "PC lenovo azul 16 ram"
+        },
+        "FechaBitacora": "10/11/2025 01:20:10"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0987654321",
+            "precio": 100000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "PC lenovo roja 16 ram"
+        },
+        "FechaBitacora": "10/11/2025 01:21:06"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0987654320",
+            "precio": 100000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "PC lenovo roja 32 ram"
+        },
+        "FechaBitacora": "10/11/2025 01:22:48"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000010",
+            "precio": 200000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "probando"
+        },
+        "FechaBitacora": "10/11/2025 01:24:33"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1000000010",
+            "precio": 200000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "probando"
+        },
+        "FechaBitacora": "10/11/2025 01:24:45"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "1100000010",
+            "precio": 200000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "probando"
+        },
+        "FechaBitacora": "10/11/2025 01:24:53"
+    },
+    {
+        "Datos": {
+            "accion": "INSERT",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000011",
+            "precio": 200000,
+            "resultado_bd": "EXITOSO: insertado",
+            "nombre": "probando"
+        },
+        "FechaBitacora": "10/11/2025 01:25:39"
+    },
+    {
+        "Datos": {
+            "accion": "UPDATE",
+            "tipo": "MOVIMIENTO_PROCESADO",
+            "codigo": "0000000011",
+            "precio": 200000,
+            "resultado_bd": "EXITOSO: actualizado",
+            "nombre": "probando7777"
+        },
+        "FechaBitacora": "10/11/2025 01:27:04"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "27/11/2025 13:40:27"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "27/11/2025 14:28:15"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "27/11/2025 15:02:48"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "27/11/2025 15:30:51"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "27/11/2025 15:38:13"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "27/11/2025 15:53:11"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "28/11/2025 10:26:28"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "28/11/2025 11:43:49"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "28/11/2025 12:04:35"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "28/11/2025 12:22:52"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Iniciado y EscritorBitacora en funcionamiento",
+            "almacen": "Almacen 1 Productos"
+        },
+        "FechaBitacora": "28/11/2025 12:38:15"
+    },
+    {
+        "Datos": {
+            "msg": "Address already in use: bind",
+            "evento": "error_inicio"
+        },
+        "FechaBitacora": "28/11/2025 12:53:44"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 12:54:45"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 22
+        },
+        "FechaBitacora": "28/11/2025 12:56:45"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 13:06:08"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 22
+        },
+        "FechaBitacora": "28/11/2025 13:07:34"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 13:48:38"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 22
+        },
+        "FechaBitacora": "28/11/2025 13:51:41"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 22
+        },
+        "FechaBitacora": "28/11/2025 14:00:37"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 14:11:49"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 22
+        },
+        "FechaBitacora": "28/11/2025 14:13:38"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 22
+        },
+        "FechaBitacora": "28/11/2025 14:14:50"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 14:18:29"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 22
+        },
+        "FechaBitacora": "28/11/2025 14:19:04"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000130497",
+            "tipo": 1
+        },
+        "FechaBitacora": "28/11/2025 14:20:49"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:20:49"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:22:30"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:23:28"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:23:30"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:23:31"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:23:42"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:23:44"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:23:52"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:23:53"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 14:24:01"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 21:50:28"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 21:50:57"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 21:51:16"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 21:51:28"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 21:51:32"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 22:08:19"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:08:53"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:09:06"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:09:08"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 22:16:21"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:16:46"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:18:43"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 22:23:46"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:24:17"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:24:20"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:26:25"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:26:27"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:26:32"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:26:42"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000001",
+            "tipo": 2
+        },
+        "FechaBitacora": "28/11/2025 22:27:15"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:27:16"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:44:47"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:45:03"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:45:10"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:45:13"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:45:18"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:45:23"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:50:37"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:51:05"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:51:08"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:51:10"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:51:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:51:14"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:52:08"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:52:10"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:52:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:52:13"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:52:15"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:52:18"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:52:23"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 23
+        },
+        "FechaBitacora": "28/11/2025 22:52:25"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000008989",
+            "tipo": 1
+        },
+        "FechaBitacora": "28/11/2025 22:53:05"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 22:53:05"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 22:58:37"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 22:58:38"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 22:58:38"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 22:58:38"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 22:58:39"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 22:59:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 22:59:20"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:01:22"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:02:06"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "28/11/2025 23:03:15"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:03:32"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:04:22"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:07:33"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:07:37"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:07:38"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:10:55"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:13:11"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:14:14"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:15:13"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:15:28"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:21:42"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:22:29"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:23:50"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:23:52"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:23:53"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:23:53"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:23:54"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:23:57"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:23:59"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:24:01"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:24:05"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:24:50"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000001",
+            "tipo": 2
+        },
+        "FechaBitacora": "28/11/2025 23:24:56"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:24:56"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:30:29"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:30:34"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:30:45"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:30:57"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:31:00"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:31:07"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000001",
+            "tipo": 2
+        },
+        "FechaBitacora": "28/11/2025 23:31:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:31:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:31:31"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:31:35"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:31:39"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:31:42"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:31:50"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:32:00"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:32:03"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:32:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:39:15"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:39:28"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:39:29"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:39:32"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 24
+        },
+        "FechaBitacora": "28/11/2025 23:39:41"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000020202",
+            "tipo": 1
+        },
+        "FechaBitacora": "28/11/2025 23:40:09"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:40:09"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:40:15"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:40:27"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000420",
+            "tipo": 2
+        },
+        "FechaBitacora": "28/11/2025 23:40:29"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:40:29"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:40:38"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:40:47"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:41:02"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:41:11"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000020202",
+            "tipo": 2
+        },
+        "FechaBitacora": "28/11/2025 23:41:21"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:41:21"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:41:31"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:41:36"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:41:40"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:41:42"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000020202",
+            "tipo": 1
+        },
+        "FechaBitacora": "28/11/2025 23:44:06"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:44:06"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:44:16"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:44:18"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:44:34"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:44:42"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000001",
+            "tipo": 1
+        },
+        "FechaBitacora": "28/11/2025 23:45:09"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:45:09"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:57:34"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:57:39"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000001",
+            "tipo": 2
+        },
+        "FechaBitacora": "28/11/2025 23:57:45"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 25
+        },
+        "FechaBitacora": "28/11/2025 23:57:45"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "9999999999",
+            "tipo": 1
+        },
+        "FechaBitacora": "28/11/2025 23:58:37"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "28/11/2025 23:58:37"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "28/11/2025 23:58:45"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:13:45"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:14:22"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:14:32"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:14:39"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:14:47"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:15:08"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "29/11/2025 00:28:11"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:28:36"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:29:03"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:29:10"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:29:31"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:29:55"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:30:07"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:30:10"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 26
+        },
+        "FechaBitacora": "29/11/2025 00:30:26"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "000033333",
+            "tipo": 1
+        },
+        "FechaBitacora": "29/11/2025 00:30:27"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:30:27"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:31:02"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:31:04"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:31:09"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:31:34"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000001",
+            "tipo": 2
+        },
+        "FechaBitacora": "29/11/2025 00:31:34"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:31:34"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:31:50"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:31:58"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000001",
+            "tipo": 2
+        },
+        "FechaBitacora": "29/11/2025 00:31:58"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:31:58"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:34:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:34:19"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:34:20"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:34:23"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 00:34:25"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "29/11/2025 16:19:47"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "29/11/2025 16:25:59"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 16:28:40"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 16:29:02"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 16:29:06"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 16:29:10"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 16:29:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 16:29:20"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 16:33:00"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "29/11/2025 17:25:38"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 17:26:12"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "29/11/2025 17:34:24"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "29/11/2025 17:36:32"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 17:36:53"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "29/11/2025 17:52:41"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 17:53:17"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "29/11/2025 18:07:50"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "29/11/2025 18:08:33"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "30/11/2025 09:18:29"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "30/11/2025 09:21:07"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "30/11/2025 09:21:51"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "30/11/2025 09:26:34"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "30/11/2025 11:06:25"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "30/11/2025 11:07:56"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "30/11/2025 11:35:06"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "30/11/2025 11:35:39"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "30/11/2025 22:13:25"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "30/11/2025 22:15:05"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "30/11/2025 22:20:02"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "30/11/2025 22:35:42"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "30/11/2025 22:43:04"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "30/11/2025 22:43:16"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "30/11/2025 23:00:25"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "30/11/2025 23:57:46"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "01/12/2025 00:03:41"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "01/12/2025 00:23:44"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "01/12/2025 00:55:43"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "01/12/2025 00:55:56"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "01/12/2025 01:35:40"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "01/12/2025 01:37:07"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "04/12/2025 10:48:56"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:49:40"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:51:06"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:51:21"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:51:25"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:51:31"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:51:38"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:51:45"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:51:48"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:51:52"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:52:13"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:52:26"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:57:25"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:57:34"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:57:39"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000001",
+            "tipo": 2
+        },
+        "FechaBitacora": "04/12/2025 10:57:40"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 10:57:40"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 11:03:02"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 27
+        },
+        "FechaBitacora": "04/12/2025 11:03:43"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "4201397044",
+            "tipo": 1
+        },
+        "FechaBitacora": "04/12/2025 11:03:43"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "04/12/2025 11:03:43"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "04/12/2025 11:03:49"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "04/12/2025 11:03:53"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "04/12/2025 12:48:58"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "04/12/2025 13:03:41"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "04/12/2025 13:30:05"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "04/12/2025 13:30:46"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "04/12/2025 15:15:50"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 01:05:08"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 02:41:16"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "06/12/2025 02:42:03"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 12:11:45"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "06/12/2025 12:22:35"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "06/12/2025 12:23:05"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "06/12/2025 12:32:20"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 28
+        },
+        "FechaBitacora": "06/12/2025 12:32:43"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000003",
+            "tipo": 1
+        },
+        "FechaBitacora": "06/12/2025 12:32:43"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 12:32:43"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 12:32:48"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 13:10:59"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:15:09"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:17:22"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:19:04"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:19:20"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:29:56"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:33:13"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:34:26"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:44:14"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:45:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:45:45"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:48:15"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:49:42"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:50:07"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:50:14"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 29
+        },
+        "FechaBitacora": "06/12/2025 13:50:41"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000004",
+            "tipo": 1
+        },
+        "FechaBitacora": "06/12/2025 13:50:41"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 30
+        },
+        "FechaBitacora": "06/12/2025 13:50:41"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 30
+        },
+        "FechaBitacora": "06/12/2025 13:50:46"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 30
+        },
+        "FechaBitacora": "06/12/2025 14:01:08"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 30
+        },
+        "FechaBitacora": "06/12/2025 14:01:31"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 30
+        },
+        "FechaBitacora": "06/12/2025 14:02:03"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000005",
+            "tipo": 1
+        },
+        "FechaBitacora": "06/12/2025 14:02:03"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 31
+        },
+        "FechaBitacora": "06/12/2025 14:02:03"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 31
+        },
+        "FechaBitacora": "06/12/2025 14:02:08"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 31
+        },
+        "FechaBitacora": "06/12/2025 14:04:12"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000006",
+            "tipo": 1
+        },
+        "FechaBitacora": "06/12/2025 14:04:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 32
+        },
+        "FechaBitacora": "06/12/2025 14:04:12"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 32
+        },
+        "FechaBitacora": "06/12/2025 14:10:15"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 32
+        },
+        "FechaBitacora": "06/12/2025 14:10:20"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 32
+        },
+        "FechaBitacora": "06/12/2025 14:10:40"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000007",
+            "tipo": 1
+        },
+        "FechaBitacora": "06/12/2025 14:10:40"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:10:40"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:10:44"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:10:50"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:10:53"
+    },
+    {
+        "Datos": {
+            "evento": "crud",
+            "codigo": "0000000007",
+            "tipo": 2
+        },
+        "FechaBitacora": "06/12/2025 14:10:53"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:10:53"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:10:59"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:14:54"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:14:59"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:15:02"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:20:23"
+    },
+    {
+        "Datos": {
+            "evento": "listar",
+            "total": 33
+        },
+        "FechaBitacora": "06/12/2025 14:20:32"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 17:22:55"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 17:26:11"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 17:28:24"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 17:31:01"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 17:42:07"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 17:45:06"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 17:49:10"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 17:52:07"
+    },
+    {
+        "Datos": {
+            "evento": "inicio",
+            "estado": "OK",
+            "modulo": "ALM1"
+        },
+        "FechaBitacora": "06/12/2025 18:14:08"
+    }
+]

@@ -1,0 +1,14 @@
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\bin\WS_Almacen.dll.config
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\bin\WS_Almacen.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\bin\WS_Almacen.pdb
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\obj\Debug\WS_Almacen.csproj.AssemblyReference.cache
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\obj\Debug\WS_Almacen.csproj.CoreCompileInputs.cache
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\obj\Debug\WS_Almacen.dll
+C:\Users\andre\Documents\CUATRIMESTRE_3_2025\T.I\Programacion_IV\Proyecto2\Codigos\P2_Final\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\obj\Debug\WS_Almacen.pdb
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\bin\WS_Almacen.dll.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\bin\WS_Almacen.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\bin\WS_Almacen.pdb
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\obj\Debug\WS_Almacen.csproj.AssemblyReference.cache
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\obj\Debug\WS_Almacen.csproj.CoreCompileInputs.cache
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\obj\Debug\WS_Almacen.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WS_Almacen\obj\Debug\WS_Almacen.pdb

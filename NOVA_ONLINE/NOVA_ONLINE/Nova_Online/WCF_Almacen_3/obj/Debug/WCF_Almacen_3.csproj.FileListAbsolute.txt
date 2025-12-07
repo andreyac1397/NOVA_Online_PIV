@@ -1,0 +1,7 @@
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WCF_Almacen_3\bin\WCF_Almacen_3.dll.config
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WCF_Almacen_3\bin\WCF_Almacen_3.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WCF_Almacen_3\bin\WCF_Almacen_3.pdb
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WCF_Almacen_3\obj\Debug\WCF_Almacen_3.csproj.AssemblyReference.cache
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WCF_Almacen_3\obj\Debug\WCF_Almacen_3.csproj.CoreCompileInputs.cache
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WCF_Almacen_3\obj\Debug\WCF_Almacen_3.dll
+C:\Users\andre\Documents\P2_Final - copia\NOVA_ONLINE\NOVA_ONLINE\Nova_Online\WCF_Almacen_3\obj\Debug\WCF_Almacen_3.pdb

@@ -1,0 +1,52 @@
+[
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Servidor iniciado",
+            "almacen": "Almacen 2 Compras"
+        },
+        "FechaBitacora": "06/10/2025 20:10:42"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Servidor iniciado",
+            "almacen": "Almacen 2 Compras"
+        },
+        "FechaBitacora": "07/10/2025 10:51:44"
+    },
+    {
+        "Datos": {
+            "tipo": "COMPRA_PROCESADA",
+            "resultado_bd": "EXITOSO",
+            "codigo_producto": "1236547892",
+            "cantidad": "0000100",
+            "numero_ingreso": "2627212200"
+        },
+        "FechaBitacora": "07/10/2025 10:53:47"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Servidor iniciado",
+            "almacen": "Almacen 2 Compras"
+        },
+        "FechaBitacora": "06/11/2025 16:30:58"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Servidor iniciado",
+            "almacen": "Almacen 2 Compras"
+        },
+        "FechaBitacora": "06/11/2025 19:54:21"
+    },
+    {
+        "Datos": {
+            "tipo": "INICIO_SERVIDOR",
+            "estado": "Servidor iniciado",
+            "almacen": "Almacen 2 Compras"
+        },
+        "FechaBitacora": "06/11/2025 20:00:43"
+    }
+]
